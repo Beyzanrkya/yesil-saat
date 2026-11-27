@@ -1,0 +1,15 @@
+{
+  "framework": "vite",
+  "buildCommand": "vite build",
+  "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/api/download-zip",
+      "destination": "https://github.com/Beyzanrkya/yesil-saat/archive/refs/heads/main.zip",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ]
+}
