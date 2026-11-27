@@ -1,0 +1,6 @@
+{
+  "name": "Yeşil Saat",
+  "description": "Hava durumu verilerine dayalı yenilenebilir enerji tahminleriyle ev aletlerinizi en temiz saatlerde çalıştırın, karbon ayak izinizi azaltın.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
